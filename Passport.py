@@ -1,0 +1,13 @@
+firstName = input("Enter your first name:")
+lastName = input("Enter your last name:")
+DOB = input("Enter you date of birth (DD/MM/YYYY):")
+gender = input('Enter you gender:')
+nationality = input("Enter your nationality:")
+age = int(input("Enter your age:"))
+
+print("First Name:", firstName)
+print("Last Name:", lastName)
+print("Date of Birth:", DOB)
+print("Gender:", gender)
+print("Nationality:", nationality)
+print("Age:", age)
